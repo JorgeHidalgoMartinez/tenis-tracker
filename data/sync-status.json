@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T10:00:55+01:00",
+  "checkedAt": "2026-12-04T16:55:51+01:00",
   "success": false,
   "message": "Sin actualización: no se obtuvieron torneos verificables de FTM. Se conserva la última instantánea, si existe.",
   "sources": [
@@ -10,8 +10,9 @@
     },
     {
       "source": "RFET",
-      "success": false,
-      "error": "HTTPSConnectionPool(host='www.rfet.es', port=443): Read timed out. (read timeout=20)"
+      "success": true,
+      "role": "directorio territorial",
+      "ftmLinkFound": true
     }
   ]
 }
